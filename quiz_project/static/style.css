@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(-45deg, #160b0b, #424038, #091309, #444b57);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Контейнер */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+    max-width: 700px;
+    margin: auto;
+    animation: fadeInUp 0.8s ease;
+}
+
+/* Заголовки */
+h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease;
+}
+
+/* Поле ввода */
+input[type="text"] {
+    padding: 10px;
+    width: 60%;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Сообщение */
+p {
+    font-size: 18px;
+    margin-top: 15px;
+    animation: fadeIn 0.5s ease;
+}
+
+/* Подсказка */
+.hint {
+    color: #ffe066;
+    font-weight: bold;
+    animation: pulse 1.5s infinite;
+}
+
+/* Списки статистики */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: rgba(255,255,255,0.15);
+    margin: 8px auto;
+    padding: 8px;
+    border-radius: 10px;
+    width: 70%;
+    animation: fadeIn 0.6s ease;
+}
+
+/* Ссылки — убираем подчеркивание */
+a {
+    color: #ffe066;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #fff;
+}
+
+/* Кнопки */
+button {
+    background: linear-gradient(45deg, #d33e24, #e8f078);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+    margin: 10px 10px 0 0;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #4deb6f, #8cfa92);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+button:active {
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Анимации */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 25px #ffffffaa; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes pulse {
+    50% { opacity: 0.6; }
+}

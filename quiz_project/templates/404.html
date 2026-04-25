@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ой... 404</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container" style="text-align:center; margin-top:100px;">
+        <h1 style="font-size:60px;">404</h1>
+        <h2>Страница потерялась...</h2>
+
+        <p style="font-size:20px;">
+            Кажется, ты зашёл туда, куда даже Google не ходит
+        </p>
+
+        <p>
+            Может, вернёмся домой?
+        </p>
+
+        <br>
+
+        <a href="{{ url_for('index') }}"
+           style="padding:10px 20px; background:#ffcc70;
+                  border-radius:10px; text-decoration:none;
+                  color:black; font-weight:bold;">
+             На главную
+        </a>
+    </div>
+
+</body>
+</html>

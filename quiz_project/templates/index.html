@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Викторина</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Выберите предмет</h1>
+
+        {% for subject in subjects %}
+            <p>
+                <a href="{{ url_for('quiz', subject=subject) }}">
+                    {{ subject }}
+                </a>
+            </p>
+        {% endfor %}
+    </div>
+</body>
+</html>

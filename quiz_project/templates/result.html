@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Результат</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body { font-size: 22px; font-family: Arial; }
+        h2 { font-size: 28px; }
+    </style>
+</head>
+<body>
+
+<h2>Результаты</h2>
+
+<p>Правильных ответов: {{ stats.correct }}</p>
+<p>Ошибок: {{ stats.errors }}</p>
+
+{% if stats.wrong_questions %}
+<h3>Разбор ошибок:</h3>
+<ul>
+{% for item in stats.wrong_questions %}
+    <li>
+        <strong>Вопрос:</strong> {{ item.question }}<br>
+        <strong>Правильный ответ:</strong> {{ item.correct_answer }}
+    </li>
+    <br>
+{% endfor %}
+</ul>
+
+{% endif %}
+
+<a href="/">На главную</a>
+
+</body>
+</html>
